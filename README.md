@@ -1,5 +1,7 @@
 # workbuddy-token-dashboard
 
+> **新版已升级为常驻服务版**（多来源扫描 / 自动同步 / 多机收口）：https://github.com/fuyi-git/tokenboard
+
 把 WorkBuddy 的真实 token 消耗变成一张**单文件离线看板**。作为一个 WorkBuddy Skill 分发：别人加载后说一句"看看我的 token 用量"，Agent 就会扫描本机会话日志，生成同款看板并打开。
 
 ## 功能
